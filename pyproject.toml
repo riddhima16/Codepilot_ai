@@ -1,0 +1,23 @@
+[project]
+name = "codepilot-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Gargipal12", email = "gaytripl.2003@gmail.com" }
+]
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi>=0.141.1",
+    "google-genai>=2.18.1",
+    "openai>=3.0.0",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.52.2",
+]
+
+[project.scripts]
+codepilot-ai = "codepilot_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
