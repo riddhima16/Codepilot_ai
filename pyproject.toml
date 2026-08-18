@@ -1,10 +1,10 @@
 [project]
 name = "codepilot-ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "CodePilot AI is a multi-agent AI system that automates GitHub issue resolution through planning, coding, review, testing, and documentation, with human approval gates for the plan and code."
 readme = "README.md"
 authors = [
-    { name = "Gargipal12", email = "gaytripl.2003@gmail.com" }
+    { name = "Riddhima Raj"}
 ]
 requires-python = ">=3.12,<3.14"
 dependencies = [
